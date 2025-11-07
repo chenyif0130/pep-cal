@@ -1,0 +1,28 @@
+用户输入(seq, charge, massType)
+          │
+          ▼
+     parseSequence
+  （解析成氨基酸数组）
+          │
+          ▼
+      calculate
+  （计算 total 和 mz）
+          │
+          ▼
+  生成 HistoryItem 对象
+          │
+   ┌──────┴───────────┐
+   │                  │
+内存状态(history[])   本地存储(localStorage)
+   │                  │
+   └──────┬───────────┘
+          ▼
+     HistoryTable 展示
+   ┌───────────┬────────────┐
+   │                        │
+导出CSV                 导出JSON
+   │                        │
+exportCSV()           exportJSON()
+   │                        │
+   ▼                        ▼
+文件下载 (CSV)         文件下载 (JSON)
